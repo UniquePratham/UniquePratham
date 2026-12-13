@@ -30,7 +30,7 @@
 ```ts
 const pratham = {
   role:       "Full Stack Developer",
-  studying:   "M.Tech CSE @ IIT Kharagpur",
+  studying:   "M.Tech CSE @ IIT Kharagpur (2026–2028)",
   location:   "Kolkata, West Bengal, India",
   focus:      ["Web platforms", "Applied AI / LLMs", "Cyber Security & CTF"],
   languages:  ["TypeScript", "Python", "JavaScript", "C", "C++", "Java", "Go"],
@@ -69,76 +69,29 @@ I build end-to-end products — from a C terminal emulator to AI-powered securit
 
 ## Featured work
 
-### 🛠️ Developer tools & systems
+These are the strongest projects with a public deployment or project showcase. Each entry links to the live site and source.
 
-| Project | What it does | Stack |
+| Project | Live | What it demonstrates |
 | :--- | :--- | :--- |
-| **[Terminator](https://uniquepratham.github.io/Terminator/)** | A Linux terminal emulator **and shell written from scratch in C** — X11 UI, independent tabs, pipelines, job control, thread/process execution modes. No PTY, no shell delegation. | `C` `X11` `POSIX` |
-| **[TidyCSV](https://uniquepratham.github.io/tidycsv/)** | Cleans messy CSV exports entirely in the browser — duplicates, whitespace, broken headers, mixed dates, bad emails. Your file never leaves the device. | `JS` `Client-side` |
-| **[RegexLab](https://uniquepratham.github.io/regexlab/)** | Test, explain and look up regular expressions from the terminal or a single offline HTML file. Zero dependencies, zero network calls. | `Python` `JS` |
-| **[gpu_poor](https://uniquepratham.github.io/gpu_poor/)** | Calculates token/s throughput and GPU memory requirements for any LLM, across llama.cpp / ggml / bnb / QLoRA quantization. | `JS` `LLM` |
-| **[iqps-go](https://qp.metakgp.org)** | Intelligent Question Paper Search for KGP — Go backend serving a real student need. | `Go` |
-
-### 🤖 AI & agentic systems
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[Locally Uncensored](https://locallyuncensored.com)** | Local-first AI desktop app — chat, agent mode, image and video generation. Auto-detects 12 local backends, single `.exe`, no Docker, no cloud. | `TypeScript` `Ollama` |
-| **[Sentinel Forge](https://sentinel-forge-gamma.vercel.app)** | Multi-agent log intelligence and automated incident response. Streams live agent progress over SSE, blends heuristics with local LLMs, emits mitigation playbooks. | `Python` `React` `LLM` |
-| **[SentinelForge AI](https://sentinel-forge-ai.vercel.app)** | AI-powered vulnerability and malicious-code detection for open-source projects, using cooperating intent / analysis / report agents. | `TypeScript` `LLM` |
-| **[TigerGraph Fraud Platform](https://web-console-three.vercel.app/)** | Agentic fraud investigation: 2-hop graph traversal, GraphRAG evidence grounding, dual-stage Next-Best-Action, FinCEN SAR narrative generation. | `Python` `TigerGraph` |
-| **[DualTextOCRFusion](https://huggingface.co/spaces/UniquePratham/DualTextOCRFusion)** | Multilingual OCR with keyword search, fusing Byaldi + Qwen2-VL and General OCR Theory. | `Python` `HF Spaces` |
-| **[Recall AI](https://github.com/UniquePratham/recall-ai)** | An AI bot that actually remembers things for you — persistent memory over conversation. | `Python` |
-| **[VSCODE_Agents](https://github.com/UniquePratham/VSCODE_Agents)** | A library of 310 GitHub Copilot agent definitions — domain specialists for backend, frontend, security, data, infra and CTF work. | `Copilot` `Prompting` |
-
-### 🌐 Products & platforms
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[CivicWeb Observatory](https://github.com/UniquePratham/DA-Project)** | Longitudinal, evidence-first observatory of India's government web infrastructure — 14,489 domains across central ministries, 36 states/UTs and 785+ districts, with SHA-256 provenance. | `Python` `Data` |
-| **[ExpenseFlow](https://expense-flow-project.vercel.app)** | Expense management with multi-level approvals, conditional workflow rules and OCR receipt scanning. | `TypeScript` `OCR` |
-| **[Nirbhaya](https://nirbhaya.vercel.app)** | Women's safety app — emergency SOS, trusted contacts, safety resources. | `Next.js` |
-| **[RevenueOS](https://revenue-os-razorpay.vercel.app)** | Autonomous merchant revenue engine — agentic commerce plus defensive risk management. | `TypeScript` `Razorpay` |
-| **[Spotter](https://rime-voice-app-sage.vercel.app/)** | Voice-native coaching copilot built on an interruptible Rime voice pipeline. | `TypeScript` `Voice AI` |
-| **[Silent Co-Driver](https://github.com/UniquePratham/GrandPrix-2026-Project)** | 3D F1 radio intelligence and driver-stress platform. | `Python` `3D` |
-| **[Quant Trading Gym](https://github.com/UniquePratham/quant_gym)** | A robotic playground for backtesting algorithmic trading strategies. | `Python` |
-| **[EchoJustice AI](https://echojusticeai.vercel.app/)** | Legal-assistance chatbot that makes justice information accessible. | `JS` `LLM` |
-| **[Utopians](https://utopians.vercel.app)** | Official site for the University of Calcutta CTF team. | `Next.js` |
-
-### 🎨 Front-end & experiments
+| **[TigerGraph Fraud Investigation](https://github.com/UniquePratham/tigergraph-fraud-investigation)** | [Open console](https://web-console-three.vercel.app/) | Agentic fraud investigation with graph traversal, evidence-grounded findings, recommended actions, and SAR narrative drafting. |
+| **[RevenueOS](https://github.com/UniquePratham/RevenueOS)** | [Open app](https://revenue-os-razorpay.vercel.app/) | Merchant revenue command center spanning payment risk, recovery, and reconciliation. |
+| **[Delhi Bus Intelligence](https://github.com/UniquePratham/delhi-bus-intelligence)** | [Open planner](https://delhi-bus-intelligence.vercel.app/) | Journey-planning experience using historical GPS and ticketing-derived crowding data; it is not a live bus feed. |
+| **[Terminator](https://github.com/UniquePratham/Terminator)** | [Project showcase](https://uniquepratham.github.io/Terminator/) | Linux terminal emulator and shell built from scratch in C/X11, with tabs, pipelines, and job control. |
+| **[ExpenseFlow](https://github.com/UniquePratham/ExpenseFlow)** | [Public preview](https://expense-flow-project.vercel.app/) | Expense approvals and OCR receipt capture. The deployed page currently presents a sign-in flow. |
+| **[TidyCSV](https://github.com/UniquePratham/tidycsv)** | [Open tool](https://uniquepratham.github.io/tidycsv/) | Cleans CSV exports in the browser, keeping files on the user's device. |
+| **[gpu_poor](https://github.com/UniquePratham/gpu_poor)** | [Open calculator](https://uniquepratham.github.io/gpu_poor/) | Estimates LLM memory requirements and token throughput across common quantization setups. |
 
 <details>
-<summary><b>Games, clones and UI experiments — click to expand</b></summary>
+<summary><b>More deployed tools and community projects</b></summary>
 
 <br />
 
-| Project | Live |
-| :--- | :--- |
-| 🐍 SnakeMania | [snakemania-37281.web.app](https://snakemania-37281.web.app/) |
-| ⭕ TicTacToe | [prathamtictactoegame.web.app](https://prathamtictactoegame.web.app/) |
-| 🎵 Spotify — my version | [prathamversionspotify.web.app](https://prathamversionspotify.web.app/) |
-| ⌨️ Online Keyboard | [pratham-keyboard.web.app](https://pratham-keyboard.web.app/) |
-| 📰 FreshShresh News | [freshshreshnews.web.app](https://freshshreshnews.web.app/) |
-| 📝 Magic Notes | [magic-notes1.web.app](https://magic-notes1.web.app/) |
-| 🪟 Windows 11 in the browser | [windows11-browser.vercel.app](https://windows11-browser.vercel.app) |
-| 📡 Pangea News | [pangeanews.vercel.app](https://pangeanews.vercel.app) |
-| 🌍 ClimaGuard | [climaguard.vercel.app](https://climaguard.vercel.app) |
-| 🏥 Vitality AI | [vitalityaiofficial.vercel.app](https://vitalityaiofficial.vercel.app/) |
-| 🚗 UrbanMotion | [urbanmotion.vercel.app](https://urbanmotion.vercel.app/) |
-| 👶 Bal Adhikar FunQuest | [bal-adhikar-funquest.vercel.app](https://bal-adhikar-funquest.vercel.app/) |
-| ✨ Destiny One | [destinyone.vercel.app](https://destinyone.vercel.app/) |
-| 🏢 ACNS | [acns-v4.vercel.app](https://acns-v4.vercel.app) |
-| 🆘 CrisisLink | [crisislink-pied.vercel.app](https://crisislink-pied.vercel.app) |
-| 👗 Reapparel | [reapparel.vercel.app](https://reapparel.vercel.app) |
-| 🎨 Icon Generator | [react-native-icon-generator](https://react-native-icon-generator-n4el6ze2i-pratham-agarwals-projects.vercel.app) |
-| 🧩 Vanilla JS Projects | [raw-html-css-js-projects.vercel.app](https://raw-html-css-js-projects.vercel.app) |
-| 🔢 CGAN Digits | [cgan-mnist-generator.vercel.app](https://cgan-mnist-generator.vercel.app) |
-| 📊 EconInsight | [econinsight-steel.vercel.app](https://econinsight-steel.vercel.app) |
-| 💬 HackAI ChatMate | [hackai-finals.vercel.app](https://hackai-finals.vercel.app) |
-| 📦 ISS Cargo | [iss-cargo-management.vercel.app](https://iss-cargo-management.vercel.app) |
-| 🎓 AdhyayanAI | [adhyayanai-five.vercel.app](https://adhyayanai-five.vercel.app) |
-| 🩺 Triaging Healthcare | [triaging-healthcare.vercel.app](https://triaging-healthcare.vercel.app) |
-| 🌾 AgriSphere | [agrisphere-nu.vercel.app](https://agrisphere-nu.vercel.app) |
+| Project | Live | Notes |
+| :--- | :--- | :--- |
+| [RegexLab](https://github.com/UniquePratham/regexlab) | [Open tool](https://uniquepratham.github.io/regexlab/) | Offline regular-expression tester. |
+| [SentinelForge AI](https://github.com/UniquePratham/SentinelForge-AI) | [Public preview](https://sentinel-forge-ai.vercel.app/) | AI-assisted vulnerability and malicious-code analysis; the public page presents sign-in. |
+| [IQPS-Go](https://github.com/UniquePratham/iqps-go) | [Open search](https://qp.metakgp.org/) | MetaKGP question-paper search service. |
+| [Utopians](https://github.com/UniquePratham/Utopians) | [Open site](https://utopians.vercel.app/) | Website for the University of Calcutta CTF team. |
 
 </details>
 
