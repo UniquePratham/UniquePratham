@@ -1,32 +1,42 @@
-"""Prepare the portrait: crop, darken and tint so it sits inside the dark card."""
+"""Crop the prepared portrait to the exact aspect ratios the cards need.
+
+Source is photo.png (already darkened and tinted), so no treatment is
+re-applied here - doing so would double-darken it.
+"""
 import os
-from PIL import Image, ImageEnhance
+from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "WhatsApp Image 2026-12-14 at 02.05.12 (1).jpeg")
+SRC = os.path.join(HERE, "photo.png")
 
 im = Image.open(SRC).convert("RGB")
 W, H = im.size
+print("source:", W, H)
 
-left, right = int(W * 0.16), int(W * 0.86)
-top, bottom = int(H * 0.06), int(H * 0.98)
-crop = im.crop((left, top, right, bottom))
 
-tw, th = 900, 1200
-cw, ch = crop.size
-scale = max(tw / cw, th / ch)
-nw, nh = int(cw * scale), int(ch * scale)
-crop = crop.resize((nw, nh), Image.LANCZOS)
-ox = (nw - tw) // 2
-oy = int((nh - th) * 0.18)
-crop = crop.crop((ox, oy, ox + tw, oy + th))
+def crop_aspect(tw, th, head_bias=0.08):
+    ar = tw / th
+    if W / H > ar:
+        nw = int(H * ar)
+        x0 = (W - nw) // 2
+        box = (x0, 0, x0 + nw, H)
+    else:
+        nh = int(W / ar)
+        y0 = int((H - nh) * head_bias)
+        box = (0, y0, W, y0 + nh)
+    return im.crop(box)
 
-crop = ImageEnhance.Brightness(crop).enhance(0.62)
-crop = ImageEnhance.Contrast(crop).enhance(1.12)
-crop = ImageEnhance.Color(crop).enhance(0.72)
 
-tint = Image.new("RGB", crop.size, (10, 26, 46))
-crop = Image.blend(crop, tint, 0.22)
+TARGETS = [
+    ("photo-portrait", 375, 500),
+    ("photo-tall", 267, 356),
+    ("photo-square", 230, 230),
+    ("photo-card", 300, 300),
+]
 
-crop.save(os.path.join(HERE, "photo.png"), "PNG", optimize=True)
-print("wrote photo.png", os.path.getsize(os.path.join(HERE, "photo.png")) // 1024, "KB")
+for name, tw, th in TARGETS:
+    c = crop_aspect(tw, th)
+    c = c.resize((tw * 2, th * 2), Image.LANCZOS)
+    out = os.path.join(HERE, f"{name}.jpg")
+    c.save(out, "JPEG", quality=86, optimize=True, progressive=True)
+    print(f"{name}.jpg  {c.size[0]}x{c.size[1]}  {os.path.getsize(out)//1024} KB")
