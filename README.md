@@ -1,232 +1,33 @@
-<div align="center">
+<!-- Profile README — generated cards live in ./assets -->
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Hi, I'm Pratham Agarwal — Full Stack Developer, Kolkata. Building products end-to-end, from C to LLMs." />
+</p>
 
-<a href="https://github.com/UniquePratham">
-  <img src="https://www.gitskins.com/api/section/hero?username=UniquePratham&theme=neon&style=aura" alt="Pratham Agarwal — Full Stack Developer, Cyber Security Enthusiast, Designer" width="860" />
-</a>
+<img src="./assets/about-life.svg" width="100%" alt="What I build: modern web and app development, AI and cloud integration, cyber security and CTF. Beyond work: competitive programming and CTF competitions." />
 
-<br />
+<img src="./assets/stack.svg" width="100%" alt="My stack: TypeScript, Python, JavaScript, React, Next.js, Node.js, Express, MongoDB, and LLM APIs." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=M.Tech+CSE+%40+IIT+Kharagpur;Full+Stack+Developer+%7C+TypeScript+%26+Python;CTF+Competitor+%7C+Cyber+Security;I+build+things+that+ship+and+stay+shipped" alt="Typing headline" />
+### Things I've built
 
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=uniquepratham&label=Profile+Views&color=22d3ee&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/badge/IIT_Kharagpur-M.Tech_CSE-0ea5e9?style=for-the-badge&logo=googlescholar&logoColor=white" alt="IIT Kharagpur" />
-<img src="https://img.shields.io/badge/Kolkata,_India-22c55e?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-
-<br /><br />
-
-<a href="https://uniquepratham-portfolio.web.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/uniquepratham"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/unique_pratham"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="mailto:gargpratham71@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="" />
-
-## `whoami`
-
-```ts
-const pratham = {
-  role:       "Full Stack Developer",
-  studying:   "M.Tech CSE @ IIT Kharagpur (2026–2028)",
-  location:   "Kolkata, West Bengal, India",
-  focus:      ["Web platforms", "Applied AI / LLMs", "Cyber Security & CTF"],
-  languages:  ["TypeScript", "Python", "JavaScript", "C", "C++", "Java", "Go"],
-  currently:  "Shipping small, sharp tools that solve one problem properly",
-  learning:   ["LLM fine-tuning", "Agentic systems", "Decentralised trust"],
-  askMeAbout: ["Web dev", "UI/UX", "CTF challenges", "Shipping side projects"],
-} as const;
-```
-
-I build end-to-end products — from a C terminal emulator to AI-powered security platforms — and I care more about whether it works in production than how clever the abstraction looks. Most of what's below is live and clickable.
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="" />
-
-## Signal
-
-<div align="center">
-
-<img src="https://www.gitskins.com/api/section/stats?username=UniquePratham&theme=neon&style=aura" alt="GitHub stats — stars, contributions, repositories, followers" width="420" />
-<img src="https://www.gitskins.com/api/section/stack?username=UniquePratham&theme=neon&style=aura" alt="Language stack weighted by repository activity" width="420" />
-
-<br />
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=UniquePratham&theme=neon&style=aura" alt="Contribution activity heatmap" width="860" />
-
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UniquePratham/UniquePratham/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UniquePratham/UniquePratham/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/UniquePratham/UniquePratham/output/github-contribution-grid-snake.svg" width="860" />
-  </picture>
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="" />
-
-## Featured work
-
-These are the strongest projects with a public deployment or project showcase. Each entry links to the live site and source.
-
-| Project | Live | What it demonstrates |
+| Project | What it does | Focus |
 | :--- | :--- | :--- |
-| **[TigerGraph Fraud Investigation](https://github.com/UniquePratham/tigergraph-fraud-investigation)** | [Open console](https://web-console-three.vercel.app/) | Agentic fraud investigation with graph traversal, evidence-grounded findings, recommended actions, and SAR narrative drafting. |
-| **[RevenueOS](https://github.com/UniquePratham/RevenueOS)** | [Open app](https://revenue-os-razorpay.vercel.app/) | Merchant revenue command center spanning payment risk, recovery, and reconciliation. |
-| **[Delhi Bus Intelligence](https://github.com/UniquePratham/delhi-bus-intelligence)** | [Open planner](https://delhi-bus-intelligence.vercel.app/) | Journey-planning experience using historical GPS and ticketing-derived crowding data; it is not a live bus feed. |
-| **[Terminator](https://github.com/UniquePratham/Terminator)** | [Project showcase](https://uniquepratham.github.io/Terminator/) | Linux terminal emulator and shell built from scratch in C/X11, with tabs, pipelines, and job control. |
-| **[ExpenseFlow](https://github.com/UniquePratham/ExpenseFlow)** | [Public preview](https://expense-flow-project.vercel.app/) | Expense approvals and OCR receipt capture. The deployed page currently presents a sign-in flow. |
-| **[TidyCSV](https://github.com/UniquePratham/tidycsv)** | [Open tool](https://uniquepratham.github.io/tidycsv/) | Cleans CSV exports in the browser, keeping files on the user's device. |
-| **[gpu_poor](https://github.com/UniquePratham/gpu_poor)** | [Open calculator](https://uniquepratham.github.io/gpu_poor/) | Estimates LLM memory requirements and token throughput across common quantization setups. |
+| [**Terminator**](https://uniquepratham.github.io/Terminator/) | Linux terminal emulator and shell written from scratch in C — X11, tabs, pipelines, job control | Systems + C |
+| [**TidyCSV**](https://uniquepratham.github.io/tidycsv/) | Cleans messy CSV exports entirely in the browser; the file never leaves the device | Tooling + Privacy |
+| [**Locally Uncensored**](https://locallyuncensored.com) | Local-first AI desktop app — chat, agent mode, image and video generation | AI + Desktop |
+| [**Sentinel Forge**](https://sentinel-forge-gamma.vercel.app) | Multi-agent log intelligence and automated incident response over SSE | Security + LLM |
+| [**CivicWeb Observatory**](https://github.com/UniquePratham/DA-Project) | Longitudinal observatory of India's government web infrastructure — 14,489 domains | Data + Research |
+| [**DualTextOCRFusion**](https://huggingface.co/spaces/UniquePratham/DualTextOCRFusion) | Multilingual OCR with keyword search, fusing Byaldi + Qwen2-VL | Vision + AI |
 
-<details>
-<summary><b>More deployed tools and community projects</b></summary>
+<img src="./assets/id-dashboard.svg" width="100%" alt="Pratham's builder pass and public dashboard. 68 public repositories, 204 contributions in the last year, 19 followers. Snapshot: December 14, 2026." />
 
-<br />
+<img src="./assets/connect.svg" width="100%" alt="Let's build something great. Connect on LinkedIn, follow @unique_pratham on X and Instagram, or visit the portfolio using the links below." />
 
-| Project | Live | Notes |
-| :--- | :--- | :--- |
-| [RegexLab](https://github.com/UniquePratham/regexlab) | [Open tool](https://uniquepratham.github.io/regexlab/) | Offline regular-expression tester. |
-| [SentinelForge AI](https://github.com/UniquePratham/SentinelForge-AI) | [Public preview](https://sentinel-forge-ai.vercel.app/) | AI-assisted vulnerability and malicious-code analysis; the public page presents sign-in. |
-| [IQPS-Go](https://github.com/UniquePratham/iqps-go) | [Open search](https://qp.metakgp.org/) | MetaKGP question-paper search service. |
-| [Utopians](https://github.com/UniquePratham/Utopians) | [Open site](https://utopians.vercel.app/) | Website for the University of Calcutta CTF team. |
+<p align="center">
+  <a href="https://www.linkedin.com/in/uniquepratham/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/unique_pratham">X — @unique_pratham</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/unique_pratham/">Instagram — @unique_pratham</a> &nbsp;·&nbsp;
+  <a href="https://uniquepratham-portfolio.web.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="mailto:gargpratham71@gmail.com">Email</a>
+</p>
 
-</details>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="" />
-
-## Achievements
-
-<div align="center">
-
-<a href="https://credforge.app/credentials/432a04e1-640c-4e54-9259-2697f4a5693f">
-  <img src="https://credforge.app/achievements/7d384e9b-6672-466c-90db-fa68dbe056cf/images/83e3483caa46da5bba54d819aa18557ad56b68375dcc52db390ba66ee543eccb-512.png" alt="DEADFACE CTF 2026 Competitor — verified Open Badges 3.0 credential" height="150" />
-</a>
-&nbsp;&nbsp;
-<a href="https://badges.parchment.com/public/assertions/LNR9VPmnRnS2nLb_t5VaQQ">
-  <img src="https://api.badgr.io/public/assertions/LNR9VPmnRnS2nLb_t5VaQQ/image" alt="DEADFACE CTF 2025 Competitor — verified badge" height="150" />
-</a>
-
-<br />
-
-<strong>DEADFACE CTF</strong> — verified competitor, 2025 &amp; 2026 · issued by Cyber Hacktics
-
-</div>
-
-<br />
-
-| | |
-| :--- | :--- |
-| 🎓 **IIT Madras — CyStar Winter School** | Shortlisted for the *Winter School on Decentralised Trust 2026* |
-| 🔐 **CTF competitions** | 20+ events played — VishwaCTF, CyberGame (SK-CERT), boroCTF (**104th, Open Division**), CREST CTF 2.0, RIFT, H7CTF, CSS CTF, SecLeaf, Obsidian Labs, ZeroDayHeist, NULL ORIGIN, DEFCON 2.0 |
-| 📜 **Oracle Certification** | **Oracle Agentic AI Foundations Associate** — August 2026 |
-| 🧠 **Google / Coursera** | Courses completed — Google AI Essentials · Foundations of Cybersecurity · Play It Safe: Manage Security Risks · Google Cloud Arcade |
-
-<div align="center">
-
-<a href="https://utopians.vercel.app"><img src="https://img.shields.io/badge/CTF_Team-Utopians-0ea5e9?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Utopians CTF team" /></a>
-<a href="https://ctftime.org/team/408313"><img src="https://img.shields.io/badge/CTFtime-Team_408313-1f6feb?style=for-the-badge&logo=ctftime&logoColor=white" alt="CTFtime profile" /></a>
-
-<br />
-
-I built the official site for <strong>Utopians</strong>, the CTF team from the University of Calcutta.
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="" />
-
-## Tech I reach for
-
-<div align="center">
-
-<strong>Languages</strong><br />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="C" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="Go" />
-
-<br /><br />
-
-<strong>Front-end</strong><br />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="Tailwind CSS" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="Bootstrap" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
-
-<br /><br />
-
-<strong>Back-end &amp; data</strong><br />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="Express" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="Firebase" />
-
-<br /><br />
-
-<strong>Tooling &amp; design</strong><br />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" height="40" alt="Photoshop" />
-<img width="10" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="Blender" />
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="" />
-
-## Let's build something
-
-<div align="center">
-
-I'm open to <strong>collaborations, freelance work and interesting problems</strong> — especially anything at the intersection of web platforms, applied AI and security.
-
-<br /><br />
-
-<a href="mailto:gargpratham71@gmail.com"><img src="https://img.shields.io/badge/gargpratham71@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://uniquepratham-portfolio.web.app/"><img src="https://img.shields.io/badge/uniquepratham-portfolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-
-<br /><br />
-
-<a href="https://linkedin.com/in/uniquepratham"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/unique_pratham"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://www.instagram.com/unique_pratham"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.facebook.com/cooluniquepratham"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
-
-<br /><br />
-
-<sub>Cards and stats on this page are rendered live from public GitHub data by <a href="https://www.gitskins.com/">GitSkins</a>.</sub>
-
-</div>
+<p align="center"><sub>Curious by default. Building with intent.</sub></p>

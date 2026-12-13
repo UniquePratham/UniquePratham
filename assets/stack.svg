@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-label="Languages, frameworks and tools I use">
+
+  <defs>
+    <linearGradient id="stack-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1020"/>
+      <stop offset="55%" stop-color="#05080f"/>
+      <stop offset="100%" stop-color="#0b1424"/>
+    </linearGradient>
+    <radialGradient id="stack-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#22d3ee" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stack-glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#a855f7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stack-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stack-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+    <pattern id="stack-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e2c47" stroke-width="1" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="680" rx="18" fill="url(#stack-bg)"/>
+  <rect width="1200" height="680" rx="18" fill="url(#stack-grid)" opacity="0.5"/>
+  <ellipse cx="216" cy="68" rx="504" ry="340" fill="url(#stack-glow)"/>
+  <ellipse cx="1056" cy="625" rx="456" ry="374" fill="url(#stack-glow2)"/>
+  <rect x="0.5" y="0.5" width="1199" height="679" rx="18" fill="none" stroke="#1e2c47" stroke-width="1"/>
+<text x="44" y="46" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#8fa3c4" letter-spacing="2.6">03 / MY ENGINE ROOM</text>
+<text x="40" y="100" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="42" font-weight="900" fill="#eef4ff" letter-spacing="-1.2" text-anchor="start">TOOLS CHANGE. CURIOSITY DOESN&#39;T.</text>
+<text x="44" y="128" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#5a6d8c" letter-spacing="2.4">LANGUAGES / SYSTEMS / INTELLIGENCE</text>
+<path d="M1092.0 74.0 l5.0 0 l-9.0 16.0 l-5.0 0 Z" fill="#22d3ee"/><path d="M1103.0 74.0 l5.0 0 l-9.0 16.0 l-5.0 0 Z" fill="#22d3ee"/><path d="M1114.0 74.0 l5.0 0 l-9.0 16.0 l-5.0 0 Z" fill="#22d3ee"/>
+<circle cx="300" cy="400" r="150" fill="none" stroke="#1e2c47" stroke-width="1"/>
+<circle cx="300" cy="400" r="205" fill="none" stroke="#1e2c47" stroke-width="1" stroke-opacity="0.6"/>
+<circle cx="300" cy="400" r="255" fill="none" stroke="#1e2c47" stroke-width="1" stroke-opacity="0.35"/>
+<rect x="248" y="348" width="104" height="104" rx="14" fill="#111a2e" stroke="#22d3ee" stroke-opacity="0.5"/>
+<text x="300" y="414" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="40" font-weight="900" fill="#22d3ee" letter-spacing="-1" text-anchor="middle">PA</text>
+<line x1="300" y1="400" x2="450.0" y2="400.0" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="450.0" cy="400.0" r="26" fill="#05080f" stroke="#22d3ee" stroke-opacity="0.55"/>
+<text x="450.0" y="404.0" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">TS</text>
+<line x1="300" y1="400" x2="393.2" y2="517.5" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="393.2" cy="517.5" r="26" fill="#05080f" stroke="#22d3ee" stroke-opacity="0.55"/>
+<text x="393.24149524059965" y="521.4990364441226" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Py</text>
+<line x1="300" y1="400" x2="265.9" y2="546.1" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="265.9" cy="546.1" r="26" fill="#05080f" stroke="#22d3ee" stroke-opacity="0.55"/>
+<text x="265.91968579603696" y="550.0771446317293" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">JS</text>
+<line x1="300" y1="400" x2="164.4" y2="464.1" stroke="#a855f7" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="164.4" cy="464.1" r="26" fill="#05080f" stroke="#a855f7" stroke-opacity="0.55"/>
+<text x="164.38917869744083" y="468.10698203507445" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#a855f7" letter-spacing="0" text-anchor="middle" font-weight="700">C</text>
+<line x1="300" y1="400" x2="165.5" y2="333.6" stroke="#a855f7" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="165.5" cy="333.6" r="26" fill="#05080f" stroke="#a855f7" stroke-opacity="0.55"/>
+<text x="165.48623754987796" y="337.6219335057721" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#a855f7" letter-spacing="0" text-anchor="middle" font-weight="700">Go</text>
+<line x1="300" y1="400" x2="268.4" y2="253.4" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="268.4" cy="253.4" r="26" fill="#05080f" stroke="#22d3ee" stroke-opacity="0.55"/>
+<text x="268.380630085383" y="257.3704823502354" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Re</text>
+<line x1="300" y1="400" x2="484.6" y2="489.2" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="484.6" cy="489.2" r="26" fill="#05080f" stroke="#22d3ee" stroke-opacity="0.55"/>
+<text x="484.5916559822988" y="493.1679344928022" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Nx</text>
+<line x1="300" y1="400" x2="344.9" y2="600.0" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="344.9" cy="600.0" r="26" fill="#05080f" stroke="#22d3ee" stroke-opacity="0.55"/>
+<text x="344.8963708540735" y="604.0232883544651" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Nd</text>
+<line x1="300" y1="400" x2="171.2" y2="559.5" stroke="#a855f7" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="171.2" cy="559.5" r="26" fill="#05080f" stroke="#a855f7" stroke-opacity="0.55"/>
+<text x="171.22440734183849" y="563.5050053620239" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#a855f7" letter-spacing="0" text-anchor="middle" font-weight="700">Mg</text>
+<line x1="300" y1="400" x2="95.0" y2="398.3" stroke="#a855f7" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="95.0" cy="398.3" r="26" fill="#05080f" stroke="#a855f7" stroke-opacity="0.55"/>
+<text x="95.0072450133749" y="402.2765142897345" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#a855f7" letter-spacing="0" text-anchor="middle" font-weight="700">LLM</text>
+<line x1="300" y1="400" x2="173.9" y2="238.4" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="173.9" cy="238.4" r="26" fill="#05080f" stroke="#22d3ee" stroke-opacity="0.55"/>
+<text x="173.92451281225723" y="242.35232284263003" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">AWS</text>
+<line x1="300" y1="400" x2="348.3" y2="200.8" stroke="#a855f7" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="348.3" cy="200.8" r="26" fill="#05080f" stroke="#a855f7" stroke-opacity="0.55"/>
+<text x="348.2531958056625" y="204.75987077262673" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#a855f7" letter-spacing="0" text-anchor="middle" font-weight="700">CTF</text>
+<line x1="600" y1="30" x2="600" y2="650" stroke="#1e2c47" stroke-width="1"/>
+<text x="636" y="176" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="10" fill="#5a6d8c" letter-spacing="2.2">01 / LANGUAGES</text>
+<rect x="636" y="192" width="160" height="86" rx="10" fill="#111a2e" stroke="#1e2c47"/>
+<rect x="636" y="192" width="160" height="86" rx="10" fill="#22d3ee" fill-opacity="0.04"/>
+<rect x="650" y="206" width="30" height="30" rx="7" fill="#22d3ee" fill-opacity="0.14"/>
+<text x="665" y="226" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">TS</text>
+<text x="650" y="260" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="17" font-weight="900" fill="#eef4ff" letter-spacing="-0.3" text-anchor="start">TypeScript</text>
+<rect x="650" y="268" width="40" height="2" rx="1" fill="#22d3ee" fill-opacity="0.7"/>
+<rect x="812" y="192" width="160" height="86" rx="10" fill="#111a2e" stroke="#1e2c47"/>
+<rect x="812" y="192" width="160" height="86" rx="10" fill="#22d3ee" fill-opacity="0.04"/>
+<rect x="826" y="206" width="30" height="30" rx="7" fill="#22d3ee" fill-opacity="0.14"/>
+<text x="841" y="226" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Py</text>
+<text x="826" y="260" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="17" font-weight="900" fill="#eef4ff" letter-spacing="-0.3" text-anchor="start">Python</text>
+<rect x="826" y="268" width="40" height="2" rx="1" fill="#22d3ee" fill-opacity="0.7"/>
+<rect x="988" y="192" width="160" height="86" rx="10" fill="#111a2e" stroke="#1e2c47"/>
+<rect x="988" y="192" width="160" height="86" rx="10" fill="#22d3ee" fill-opacity="0.04"/>
+<rect x="1002" y="206" width="30" height="30" rx="7" fill="#22d3ee" fill-opacity="0.14"/>
+<text x="1017" y="226" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">JS</text>
+<text x="1002" y="260" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="17" font-weight="900" fill="#eef4ff" letter-spacing="-0.3" text-anchor="start">JavaScript</text>
+<rect x="1002" y="268" width="40" height="2" rx="1" fill="#22d3ee" fill-opacity="0.7"/>
+<text x="636" y="336" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="10" fill="#5a6d8c" letter-spacing="2.2">02 / FRONTEND &amp; RUNTIME</text>
+<rect x="636" y="352" width="160" height="86" rx="10" fill="#111a2e" stroke="#1e2c47"/>
+<rect x="636" y="352" width="160" height="86" rx="10" fill="#22d3ee" fill-opacity="0.04"/>
+<rect x="650" y="366" width="30" height="30" rx="7" fill="#22d3ee" fill-opacity="0.14"/>
+<text x="665" y="386" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Re</text>
+<text x="650" y="420" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="17" font-weight="900" fill="#eef4ff" letter-spacing="-0.3" text-anchor="start">React</text>
+<rect x="650" y="428" width="40" height="2" rx="1" fill="#22d3ee" fill-opacity="0.7"/>
+<rect x="812" y="352" width="160" height="86" rx="10" fill="#111a2e" stroke="#1e2c47"/>
+<rect x="812" y="352" width="160" height="86" rx="10" fill="#22d3ee" fill-opacity="0.04"/>
+<rect x="826" y="366" width="30" height="30" rx="7" fill="#22d3ee" fill-opacity="0.14"/>
+<text x="841" y="386" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Nx</text>
+<text x="826" y="420" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="17" font-weight="900" fill="#eef4ff" letter-spacing="-0.3" text-anchor="start">Next.js</text>
+<rect x="826" y="428" width="40" height="2" rx="1" fill="#22d3ee" fill-opacity="0.7"/>
+<rect x="988" y="352" width="160" height="86" rx="10" fill="#111a2e" stroke="#1e2c47"/>
+<rect x="988" y="352" width="160" height="86" rx="10" fill="#22d3ee" fill-opacity="0.04"/>
+<rect x="1002" y="366" width="30" height="30" rx="7" fill="#22d3ee" fill-opacity="0.14"/>
+<text x="1017" y="386" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Nd</text>
+<text x="1002" y="420" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="17" font-weight="900" fill="#eef4ff" letter-spacing="-0.3" text-anchor="start">Node.js</text>
+<rect x="1002" y="428" width="40" height="2" rx="1" fill="#22d3ee" fill-opacity="0.7"/>
+<text x="636" y="496" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="10" fill="#5a6d8c" letter-spacing="2.2">03 / BACKEND, CLOUD &amp; AI</text>
+<rect x="636" y="512" width="160" height="86" rx="10" fill="#111a2e" stroke="#1e2c47"/>
+<rect x="636" y="512" width="160" height="86" rx="10" fill="#22d3ee" fill-opacity="0.04"/>
+<rect x="650" y="526" width="30" height="30" rx="7" fill="#22d3ee" fill-opacity="0.14"/>
+<text x="665" y="546" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Ex</text>
+<text x="650" y="580" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="17" font-weight="900" fill="#eef4ff" letter-spacing="-0.3" text-anchor="start">Express</text>
+<rect x="650" y="588" width="40" height="2" rx="1" fill="#22d3ee" fill-opacity="0.7"/>
+<rect x="812" y="512" width="160" height="86" rx="10" fill="#111a2e" stroke="#1e2c47"/>
+<rect x="812" y="512" width="160" height="86" rx="10" fill="#22d3ee" fill-opacity="0.04"/>
+<rect x="826" y="526" width="30" height="30" rx="7" fill="#22d3ee" fill-opacity="0.14"/>
+<text x="841" y="546" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">Mg</text>
+<text x="826" y="580" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="17" font-weight="900" fill="#eef4ff" letter-spacing="-0.3" text-anchor="start">MongoDB</text>
+<rect x="826" y="588" width="40" height="2" rx="1" fill="#22d3ee" fill-opacity="0.7"/>
+<rect x="988" y="512" width="160" height="86" rx="10" fill="#111a2e" stroke="#1e2c47"/>
+<rect x="988" y="512" width="160" height="86" rx="10" fill="#22d3ee" fill-opacity="0.04"/>
+<rect x="1002" y="526" width="30" height="30" rx="7" fill="#22d3ee" fill-opacity="0.14"/>
+<text x="1017" y="546" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#22d3ee" letter-spacing="0" text-anchor="middle" font-weight="700">AI</text>
+<text x="1002" y="580" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-size="17" font-weight="900" fill="#eef4ff" letter-spacing="-0.3" text-anchor="start">LLM APIs</text>
+<rect x="1002" y="588" width="40" height="2" rx="1" fill="#22d3ee" fill-opacity="0.7"/>
+<text x="44" y="640" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="10" fill="#5a6d8c" letter-spacing="2.2">CODE IS THE TOOL. IMPACT IS THE POINT.</text>
+<text x="636" y="640" font-family="'Consolas','SF Mono','DejaVu Sans Mono',monospace" font-size="10" fill="#5a6d8c" letter-spacing="2.2">BUILD / MENTOR / CREATE / REPEAT</text>
+</svg>
